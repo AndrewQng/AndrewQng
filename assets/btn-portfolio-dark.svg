@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 44" width="176" height="44" role="img" aria-label="Portfolio">
+  <defs>
+    <style>
+      .font-main { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    </style>
+    <linearGradient id="btnFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.10" />
+    </linearGradient>
+    <linearGradient id="btnRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.62" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.45" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="174" height="42" rx="21" fill="url(#btnFill)" stroke="url(#btnRim)" stroke-width="1.2" />
+  <circle cx="42" cy="22" r="7.5" fill="none" stroke="#7dd3fc" stroke-width="1.5" />
+  <ellipse cx="42" cy="22" rx="3.4" ry="7.5" fill="none" stroke="#7dd3fc" stroke-width="1.2" />
+  <line x1="34.5" y1="22" x2="49.5" y2="22" stroke="#7dd3fc" stroke-width="1.2" />
+  <text x="103" y="27" text-anchor="middle" class="font-main" font-size="14.5" font-weight="600" fill="#f8fafc">Portfolio</text>
+</svg>
