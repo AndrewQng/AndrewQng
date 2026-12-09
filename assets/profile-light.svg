@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="100%" role="img" aria-label="Nguyễn Quyền — Software Engineer and Prompt Engineer">
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes ribbonA {
+        0%, 100% { transform: translate(0px, 0px) scale(1); }
+        50% { transform: translate(24px, -14px) scale(1.05); }
+      }
+      @keyframes ribbonB {
+        0%, 100% { transform: translate(0px, 0px) scale(1); }
+        50% { transform: translate(-22px, 16px) scale(0.96); }
+      }
+      .aurora-1 { animation: ribbonA 16s ease-in-out infinite; transform-origin: 200px 90px; }
+      .aurora-2 { animation: ribbonB 20s ease-in-out infinite; transform-origin: 680px 180px; }
+    </style>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="876" height="256" rx="22" />
+    </clipPath>
+
+    <clipPath id="panelClip">
+      <rect x="526" y="34" width="312" height="192" rx="16" />
+    </clipPath>
+
+    <linearGradient id="bgBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5ff" />
+      <stop offset="55%" stop-color="#f3f5fe" />
+      <stop offset="100%" stop-color="#f7f4ff" />
+    </linearGradient>
+
+    <linearGradient id="cardGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#f8fafc" stop-opacity="0.46" />
+      <stop offset="100%" stop-color="#e0e7ff" stop-opacity="0.52" />
+    </linearGradient>
+
+    <linearGradient id="cardRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.96" />
+      <stop offset="40%" stop-color="#cbd5e1" stop-opacity="0.45" />
+      <stop offset="75%" stop-color="#7dd3fc" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.70" />
+    </linearGradient>
+
+    <linearGradient id="innerHairline" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.88" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0.30" />
+    </linearGradient>
+
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.70" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="bottomChromatic" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.24" />
+      <stop offset="68%" stop-color="#8b5cf6" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.85" />
+      <stop offset="60%" stop-color="#7c3aed" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#0d9488" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="specFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.82" />
+      <stop offset="50%" stop-color="#f8fafc" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#e0e7ff" stop-opacity="0.64" />
+    </linearGradient>
+
+    <linearGradient id="specRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="48%" stop-color="#cbd5e1" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.60" />
+    </linearGradient>
+
+    <filter id="auroraBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="55" />
+    </filter>
+
+    <filter id="dotGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="panelShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#64748b" flood-opacity="0.14" />
+    </filter>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="876" height="256" rx="22" fill="url(#bgBase)" />
+
+    <!-- Liquid Aurora Light Ribbons -->
+    <g filter="url(#auroraBlur)">
+      <ellipse class="aurora-1" cx="195" cy="72" rx="230" ry="115" fill="#38bdf8" opacity="0.28" />
+      <ellipse cx="445" cy="220" rx="210" ry="95" fill="#3b82f6" opacity="0.18" />
+      <ellipse class="aurora-2" cx="695" cy="185" rx="220" ry="120" fill="#8b5cf6" opacity="0.24" />
+      <circle cx="755" cy="52" r="95" fill="#2dd4bf" opacity="0.22" />
+    </g>
+
+    <!-- Unified Liquid Glass Surface -->
+    <rect x="2" y="2" width="876" height="256" rx="22" fill="url(#cardGlass)" />
+    <ellipse cx="220" cy="12" rx="360" ry="108" fill="url(#sheenGrad)" transform="rotate(-9 220 12)" />
+    <rect x="120" y="248" width="640" height="10" fill="url(#bottomChromatic)" />
+  </g>
+
+  <!-- Specular Iridescent Rim & Inner Hairline -->
+  <rect x="2" y="2" width="876" height="256" rx="22" fill="none" stroke="url(#cardRim)" stroke-width="1.4" />
+  <rect x="3.5" y="3.5" width="873" height="253" rx="20.5" fill="none" stroke="url(#innerHairline)" stroke-width="1" />
+
+  <!-- Left Column: Editorial Identity -->
+  <circle cx="51" cy="38" r="4" fill="#0284c7" filter="url(#dotGlow)" />
+  <text x="64" y="42" class="font-sans" font-size="11.5" font-weight="600" letter-spacing="1.8" fill="#475569">ANDREW QNG</text>
+
+  <text x="46" y="114" class="font-sans" font-size="40" font-weight="700" letter-spacing="-1" fill="#0f172a">Nguyễn Quyền</text>
+
+  <text x="46" y="152" class="font-sans" font-size="17" font-weight="600" fill="#1e293b">Software Engineer <tspan fill="#0284c7" font-weight="400">/</tspan> Prompt Engineer</text>
+
+  <text x="46" y="190" class="font-sans" font-size="13.5" font-weight="400" fill="#475569">Crafting reliable software &amp; precision AI prompt systems.</text>
+
+  <rect x="46" y="218" width="140" height="2" rx="1" fill="url(#accentBar)" />
+
+  <!-- Right Column: Recessed Frosted Glass Spec Sheet -->
+  <g filter="url(#panelShadow)">
+    <rect x="526" y="34" width="312" height="192" rx="16" fill="url(#specFill)" />
+  </g>
+  <g clip-path="url(#panelClip)">
+    <ellipse cx="620" cy="24" rx="180" ry="56" fill="url(#sheenGrad)" transform="rotate(-8 620 24)" />
+  </g>
+  <rect x="526" y="34" width="312" height="192" rx="16" fill="none" stroke="url(#specRim)" stroke-width="1.2" />
+
+  <!-- Spec Sheet Header -->
+  <circle cx="546" cy="56" r="3" fill="#64748b" opacity="0.45" />
+  <circle cx="557" cy="56" r="3" fill="#64748b" opacity="0.30" />
+  <circle cx="568" cy="56" r="3" fill="#64748b" opacity="0.18" />
+  <text x="582" y="60" class="font-mono" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#64748b">PROFILE</text>
+  <text x="818" y="60" text-anchor="end" class="font-mono" font-size="10.5" font-weight="500" fill="#94a3b8">v2.0</text>
+  <line x1="544" y1="74" x2="820" y2="74" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="1" />
+
+  <!-- Spec Sheet Key-Value Rows -->
+  <text x="546" y="102" class="font-mono" font-size="11.5" font-weight="600" fill="#0284c7">ROLE</text>
+  <text x="614" y="102" class="font-mono" font-size="12.5" font-weight="500" fill="#0f172a">Software · Prompt</text>
+
+  <text x="546" y="134" class="font-mono" font-size="11.5" font-weight="600" fill="#0284c7">FOCUS</text>
+  <text x="614" y="134" class="font-mono" font-size="12.5" font-weight="500" fill="#0f172a">Systems · LLM Workflows</text>
+
+  <text x="546" y="166" class="font-mono" font-size="11.5" font-weight="600" fill="#0284c7">ORIGIN</text>
+  <text x="614" y="166" class="font-mono" font-size="12.5" font-weight="500" fill="#0f172a">Vietnam</text>
+
+  <text x="546" y="198" class="font-mono" font-size="11.5" font-weight="600" fill="#0284c7">WEB</text>
+  <text x="614" y="198" class="font-mono" font-size="12.5" font-weight="500" fill="#7c3aed">andrewqng.github.io</text>
+</svg>
