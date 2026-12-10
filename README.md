@@ -5,5 +5,5 @@
 </picture>
 
 <p align="center">
-  <a href="https://andrewqng.github.io/Andrew.dev/"><strong>andrewqng.github.io/Andrew.dev</strong></a>
+  <a href="http://andrewngf.cv/"><strong>andrewqng.github.io/Andrew.dev</strong></a>
 </p>
